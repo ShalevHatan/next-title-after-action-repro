@@ -1,0 +1,7 @@
+{
+  "name": "next-title-after-action-repro",
+  "private": true,
+  "scripts": { "dev": "next dev", "build": "next build", "start": "next start", "proxy": "node slow-title-proxy.mjs" },
+  "dependencies": { "next": "canary", "react": "latest", "react-dom": "latest" },
+  "devDependencies": { "typescript": "latest", "@types/react": "latest", "@types/node": "latest" }
+}
